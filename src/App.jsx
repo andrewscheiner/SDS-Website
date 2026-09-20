@@ -111,6 +111,31 @@ export default function App() {
 
           <article className="product-card">
             <div className="product-copy">
+              <span className="product-tag">EDUCATION</span>
+
+              <h3>The Daily Debug™</h3>
+
+              <p>
+                Randomly generated "do-now" questions for educators to provide their students
+                as a daily warm-up exercise when starting class.
+              </p>
+
+              <a href="/daily-debug" className="product-link">
+                Visit The Daily Debug <span aria-hidden="true">→</span>
+              </a>
+            </div>
+
+            <div className="product-visual product-visual-education">
+              <div className="visual-card">
+                <span className="visual-label">Daily Warmup</span>
+                <strong>"What is your favorite ice cream?"</strong>
+                <p>Fun questions for daily engagement.</p>
+              </div>
+            </div>
+          </article>
+
+          <article className="product-card">
+            <div className="product-copy">
               <span className="product-tag">SPORTS</span>
 
               <h3>Baseball Game Creator</h3>
