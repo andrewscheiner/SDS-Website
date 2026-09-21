@@ -95,7 +95,10 @@ export default function App() {
                 quickly evaluate their students' knowledge.
               </p>
 
-              <a href="https://andrewscheiner.github.io/_includes/PROJECTS/RapidResponseAssessment/index.html" className="product-link">
+              <a href="https://andrewscheiner.github.io/_includes/PROJECTS/RapidResponseAssessment/index.html" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="product-link">
                 Preview this product <span aria-hidden="true">↗</span>
               </a>
             </div>
