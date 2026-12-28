@@ -2,8 +2,8 @@
 React app deployed to Cloudflare Pages.
 
 ## Local development
-npm install
-npm run dev
+1. npm install
+2. npm run dev
 
 ## Production build
 npm run build
