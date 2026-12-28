@@ -171,7 +171,7 @@ export default function App() {
         </div>
       </section>
 
-      <section id="about" className="products-section">
+      <section id="about" className="about-section">
         <div className="products-heading">
           <p className="section-eyebrow">ABOUT SCHEINER DIGITAL SOLUTIONS</p>
 
