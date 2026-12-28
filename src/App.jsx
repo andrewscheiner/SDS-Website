@@ -263,18 +263,24 @@ export default function App() {
               <a
                 href="https://www.linkedin.com/in/andrew-scheiner-8827b9233/"
                 className="product-link"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Andrew's LinkedIn <span aria-hidden="true">→</span>
               </a>
               <a
                 href="https://andrewscheiner.github.io/"
                 className="product-link"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Andrew's Personal Page <span aria-hidden="true">→</span>
               </a>
               <a
                 href="https://github.com/andrewscheiner"
                 className="product-link"
+                target="_blank"
+                rel="noopener noreferrer"
               >
                 Andrew's GitHub <span aria-hidden="true">→</span>
               </a>
