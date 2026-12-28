@@ -238,11 +238,21 @@ export default function App() {
                 <strong class="unique-strong">Currently teaching High School Computer Science</strong>
               </p>
               <br/>
-              <p style={{color: "#ffffff"}}>
-               Andrew Scheiner has a unique background in teaching, computer science, data analytics,
-                and software development. Andrew uses Scheiner Digital Solutions as a platform to bring his innovative products
-                to life. His mission is to serve a wide community and invite aspiring developers to join in creating meaningful digital solutions that make a difference in the world.   
-              </p>
+              <div
+                style={{
+                  border: "2px solid #ffffff",
+                  borderRadius: "8px",
+                  padding: "16px",
+                  margin: "16px 0",
+                  color: "#ffffff"
+                }}
+              >
+                <p style={{ margin: 0, color: "#ffffff" }}>
+                  Andrew Scheiner has a unique background in teaching, computer science, data analytics,
+                  and software development. Andrew uses Scheiner Digital Solutions as a platform to bring his innovative products
+                  to life. His mission is to serve a wide community and invite aspiring developers to join in creating meaningful digital solutions that make a difference in the world.
+                </p>
+              </div>
 
               <a
                 href="https://www.linkedin.com/in/andrew-scheiner-8827b9233/"

@@ -256,13 +256,20 @@
 
 .products-section {
   padding: 5em 24px;
-
-  background: #0b2023;
+  background:
+      radial-gradient(
+        circle at 80% 15%,
+        rgba(0, 138, 146, 0.14),
+        transparent 32%
+      ),
+      #0b2023;
+    color: white;
 }
 
 .products-heading {
   width: min(1100px, 100%);
   margin: 0 auto 50px;
+  text-align: center;
 }
 
 .section-eyebrow {
@@ -288,7 +295,7 @@
 .products-heading > p:last-child {
   max-width: 620px;
 
-  margin: 18px 0 0;
+  margin: 18px auto 0;
 
   color: #a9b9ba;
 
@@ -337,7 +344,10 @@
 
   display: flex;
   flex-direction: column;
+  align-items: center;
   justify-content: center;
+
+  text-align: center;
 }
 
 .product-tag {
