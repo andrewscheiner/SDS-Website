@@ -101,6 +101,12 @@ export default function App() {
                 className="product-link">
                 Preview this product <span aria-hidden="true">↗</span>
               </a>
+              <a href="https://forms.gle/VYqWkfJPm3x7EAYNA" 
+                target="_blank"
+                rel="noopener noreferrer"
+                className="product-link">
+                Request more information <span aria-hidden="true">↗</span>
+              </a>
             </div>
 
             <div className="product-visual product-visual-education">
