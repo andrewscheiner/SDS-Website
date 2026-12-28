@@ -14,10 +14,10 @@ export default function App() {
         </a>
 
         <nav className="nav">
-          <a href="#home">Home</a>
+          {/* <a href="#home">Home</a> */}
           <a href="#services">Products</a>
           <a href="#about">About</a>
-          <a href="#contact" className="nav-contact">
+          <a href="mailto:scheinerdigitalsolutions@gmail.com?subject=Business%20Inquiry" className="nav-contact">
             Contact
           </a>
         </nav>
@@ -56,7 +56,7 @@ export default function App() {
 
             <img
               src="/logo.png"
-              alt=""
+              alt="Scheiner Digital Solutions Logo"
               className="hero-logo"
             />
           </div>
@@ -131,7 +131,7 @@ export default function App() {
             <div className="product-visual product-visual-education">
               <div className="visual-card">
                 <span className="visual-label">Daily Warmup</span>
-                <strong>"What is your favorite ice cream?"</strong>
+                <strong>"What is one thing you want to learn today?"</strong>
                 <p>Fun questions for daily engagement.</p>
               </div>
             </div>
@@ -166,6 +166,102 @@ export default function App() {
                 <div className="base base-two"></div>
                 <div className="base base-three"></div>
               </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" className="products-section">
+        <div className="products-heading">
+          <p className="section-eyebrow">ABOUT SCHEINER DIGITAL SOLUTIONS</p>
+
+          <h2>Practical solutions. Meaningful impact.</h2>
+
+          <p>
+            Scheiner Digital Solutions builds thoughtful digital products that
+            help people <strong className="unique-strong">grow</strong>, <strong className="unique-strong">express creativity</strong>, and <strong className="unique-strong">solve problems</strong> in the real world.
+          </p>
+        </div>
+
+        <div className="products-grid">
+          <article
+            className="product-card"
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              alignItems: "stretch",
+              width: "100%"
+            }}
+          >
+            <div
+              className="product-visual product-visual-education"
+              style={{
+                width: "100%",
+                minHeight: "320px",
+                order: 1
+              }}
+            >
+              <img
+                src="/Andrew_Scheiner.jpg"
+                alt="Andrew Scheiner, CEO of Scheiner Digital Solutions"
+                className="logo"
+                style={{
+                  width: "100%",
+                  height: "100%",
+                  display: "block",
+                  objectFit: "cover",
+                  objectPosition: "top"
+                }}
+              />
+            </div>
+
+            <div
+              className="product-copy"
+              style={{
+                width: "100%",
+                boxSizing: "border-box",
+                order: 2
+              }}
+            >
+              <span className="product-tag">FOUNDER & CEO</span>
+
+              <h3>Andrew Scheiner</h3>
+              <p>
+                <strong class="unique-strong">B.S. in Computer Science & Data Analytics from Dickinson College</strong>
+              </p>
+              <br/>
+              <p>
+                <strong class="unique-strong">M.Ed. in Secondary Education from Kutztown University</strong> [In progress]
+              </p>
+              <br/>
+              <p>
+                <strong class="unique-strong">Currently teaching High School Computer Science</strong>
+              </p>
+              <br/>
+              <p style={{color: "#ffffff"}}>
+               Andrew Scheiner has a unique background in teaching, computer science, data analytics,
+                and software development. Andrew uses Scheiner Digital Solutions as a platform to bring his innovative products
+                to life. His mission is to serve a wide community and invite aspiring developers to join in creating meaningful digital solutions that make a difference in the world.   
+              </p>
+
+              <a
+                href="https://www.linkedin.com/in/andrew-scheiner-8827b9233/"
+                className="product-link"
+              >
+                Andrew's LinkedIn <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="https://andrewscheiner.github.io/"
+                className="product-link"
+              >
+                Andrew's Personal Page <span aria-hidden="true">→</span>
+              </a>
+              <a
+                href="https://github.com/andrewscheiner"
+                className="product-link"
+              >
+                Andrew's GitHub <span aria-hidden="true">→</span>
+              </a>
             </div>
           </article>
         </div>
